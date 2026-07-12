@@ -1,0 +1,6 @@
+python-docx
+faiss-cpu
+numpy
+sentence-transformers
+langchain-text-splitters
+google-genai
