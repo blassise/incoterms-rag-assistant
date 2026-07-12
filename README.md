@@ -40,7 +40,7 @@ The objective is to demonstrate how RAG can improve document-based question answ
 
 ## Repository Contents
 
-- `Incoterms_2020_RAG_Assistant.ipynb`: Complete Colab notebook
+- `Incoterms_RAG_Assistant.ipynb`: Complete Colab notebook
 - `README.md`: Project overview and instructions
 - `requirements.txt`: Required Python packages
 
